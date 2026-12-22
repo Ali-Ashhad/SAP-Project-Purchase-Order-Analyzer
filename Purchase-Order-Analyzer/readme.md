@@ -60,6 +60,6 @@ This repository is intended for educational and learning purposes. It is based o
 
 ## Author
 
-**Shreyansh Singh Rana**
+**Ali Ashhad**
 
-GitHub: [@Shreyanshrana06](https://github.com/Shreyanshrana06)
+GitHub: [@Ali-Ashhad](https://github.com/Ali-Ashhad)
